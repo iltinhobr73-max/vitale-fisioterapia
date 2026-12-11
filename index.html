@@ -19,6 +19,15 @@
 @media(min-width:820px){.wrap{width:min(100% - 4rem,1180px)}.hero-grid{grid-template-columns:1.05fr 1fr}.split{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-split{align-items:start}.stats-grid,.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.stat+.stat{border-left:1px solid #a7c29465}.services{grid-template-columns:repeat(4,minmax(0,1fr))}.testimonials{grid-template-columns:repeat(3,minmax(0,1fr))}.footer-grid{grid-template-columns:1fr 1fr}.hero-media{max-height:510px}}
 @media(min-width:1020px){.nav-toggle{display:none}.nav{position:static;display:flex;align-items:center;gap:clamp(.8rem,1.7vw,1.6rem);padding:0;border:0;box-shadow:none;background:transparent}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}[data-reveal]{transition:none}[data-reveal].awaiting{opacity:1;transform:none}}
+/* Animação de entrada da hero */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-grid > div:first-child { animation: hero-enter .65s ease-out both; }
+  .hero-media { animation: hero-enter .8s .12s ease-out both; }
+  @keyframes hero-enter {
+    from { opacity: .72; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
 </style>
 </head>
 <body>
